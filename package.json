@@ -1,0 +1,7 @@
+{
+  "name": "altcha-service",
+  "version": "1.0.0",
+  "dependencies": {
+    "altcha-lib": "^0.5.0"
+  }
+}
